@@ -19,7 +19,7 @@ A Python service that reads a patient's record from a FHIR R4 server and answers
 
 ## Roadmap
 
-- [ ] Project setup and `/health` endpoint
+- [x] Project setup and `/health` endpoint
 - [ ] FHIR R4 models and sandbox connection
 - [ ] Retrieval with resource-level citations
 - [ ] Question answering with refusal when unsupported
